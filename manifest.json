@@ -15,13 +15,6 @@
       "image": "cat_meow.png",
       "title": "猫の鳴き声",
       "description": "ニャーンと可愛く！"
-    },
-    {
-      "key": "豚",
-      "audio": "pig_oink.mp3",
-      "image": "pig_oink.png",
-      "title": "豚の鳴き声",
-      "description": "ブヒブヒ！"
     }
   ]
 }
