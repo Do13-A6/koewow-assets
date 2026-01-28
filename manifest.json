@@ -4,14 +4,14 @@
   "assets": [
     {
       "key": "犬",
-      "audio": "犬の鳴き声2.mp3",
+      "audio": "dog_bark.mp3",
       "image": "dog_bark.png",
       "title": "犬の鳴き声",
       "description": "ワンワン！と元気よく！"
     },
     {
       "key": "猫",
-      "audio": "猫の鳴き声1.mp3",
+      "audio": "cat_meow.mp3",
       "image": "cat_meow.png",
       "title": "猫の鳴き声",
       "description": "ニャーンと可愛く！"
